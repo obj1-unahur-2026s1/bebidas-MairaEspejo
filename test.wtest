@@ -1,0 +1,10 @@
+import tito.*
+import bebidas.*
+describe "Test de Tito" {
+  test "Tito consume 10 de whisky" {
+    (tito.consumir(10,whisky))
+    assert.equals(whisky, tito.sustanciaActual())
+    assert.equals(0.34868, tito.rendimiento())
+    assert.equals(10, tito.dosisConsumida())
+  }
+}
